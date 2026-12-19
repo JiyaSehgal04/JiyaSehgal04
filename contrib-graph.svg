@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" font-family="'Segoe UI', Ubuntu, sans-serif">
+<defs>
+  <linearGradient id="stroke" x1="0" x2="1"><stop offset="0" stop-color="#bd93f9"/><stop offset="1" stop-color="#ff79c6"/></linearGradient>
+  <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff79c6" stop-opacity=".35"/><stop offset="1" stop-color="#bd93f9" stop-opacity="0"/></linearGradient>
+  <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#343746"/><stop offset="1" stop-color="#2d2f3d"/></linearGradient>
+  <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+  .draw {stroke-dasharray: 914; stroke-dashoffset: 914; animation: draw 2.6s ease-out .3s forwards;}
+  @keyframes draw {to {stroke-dashoffset: 0;}}
+  .fade {opacity: 0; animation: fade 1.2s ease-out 1.8s forwards;}
+  @keyframes fade {to {opacity: 1;}}
+  .pulse {transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-in-out 2.9s infinite;}
+  @keyframes pulse {0%,100% {transform: scale(1); opacity: .9;} 50% {transform: scale(2.4); opacity: 0;}}
+  .tile {opacity: 0; animation: fade .6s ease-out forwards;}
+  .lbl {fill: #6272a4; font-size: 11px;}
+</style>
+<rect width="900" height="400" rx="8" fill="#282a36"/>
+<text x="28" y="40" fill="#ff79c6" font-size="20" font-weight="700">Contribution Journey</text>
+<text x="872" y="40" fill="#6272a4" font-size="12" text-anchor="end">since Aug 2023 · updated Dec 19, 2026</text>
+
+<g class="tile" style="animation-delay:0.00s"><rect x="28.0" y="58" width="200.5" height="66" rx="8" fill="url(#tile)" stroke="#44475a"/><rect x="28.0" y="58" width="4" height="66" rx="2" fill="#ff79c6"/><text x="46.0" y="78" fill="#6272a4" font-size="10" font-weight="600" letter-spacing="1">ALL-TIME</text><text x="46.0" y="106" fill="#ff79c6" font-size="26" font-weight="700">126</text><text x="97.0" y="106" fill="#6272a4" font-size="11">contributions</text></g>
+<g class="tile" style="animation-delay:0.12s"><rect x="242.5" y="58" width="200.5" height="66" rx="8" fill="url(#tile)" stroke="#44475a"/><rect x="242.5" y="58" width="4" height="66" rx="2" fill="#bd93f9"/><text x="260.5" y="78" fill="#6272a4" font-size="10" font-weight="600" letter-spacing="1">LAST 12 MONTHS</text><text x="260.5" y="106" fill="#bd93f9" font-size="26" font-weight="700">47</text><text x="294.5" y="106" fill="#6272a4" font-size="11">contributions</text></g>
+<g class="tile" style="animation-delay:0.24s"><rect x="457.0" y="58" width="200.5" height="66" rx="8" fill="url(#tile)" stroke="#44475a"/><rect x="457.0" y="58" width="4" height="66" rx="2" fill="#8be9fd"/><text x="475.0" y="78" fill="#6272a4" font-size="10" font-weight="600" letter-spacing="1">ACTIVE DAYS</text><text x="475.0" y="106" fill="#8be9fd" font-size="26" font-weight="700">39</text><text x="509.0" y="106" fill="#6272a4" font-size="11">days with commits</text></g>
+<g class="tile" style="animation-delay:0.36s"><rect x="671.5" y="58" width="200.5" height="66" rx="8" fill="url(#tile)" stroke="#44475a"/><rect x="671.5" y="58" width="4" height="66" rx="2" fill="#50fa7b"/><text x="689.5" y="78" fill="#6272a4" font-size="10" font-weight="600" letter-spacing="1">BEST DAY</text><text x="689.5" y="106" fill="#50fa7b" font-size="26" font-weight="700">24</text><text x="723.5" y="106" fill="#6272a4" font-size="11">on Feb 18, 2025</text></g>
+<line x1="64" x2="864" y1="345.0" y2="345.0" stroke="#44475a" stroke-dasharray=""/>
+<text class="lbl" x="54" y="349.0" text-anchor="end">0</text>
+<line x1="64" x2="864" y1="296.2" y2="296.2" stroke="#44475a" stroke-dasharray="2 5"/>
+<text class="lbl" x="54" y="300.2" text-anchor="end">40</text>
+<line x1="64" x2="864" y1="247.5" y2="247.5" stroke="#44475a" stroke-dasharray="2 5"/>
+<text class="lbl" x="54" y="251.5" text-anchor="end">80</text>
+<line x1="64" x2="864" y1="198.8" y2="198.8" stroke="#44475a" stroke-dasharray="2 5"/>
+<text class="lbl" x="54" y="202.8" text-anchor="end">120</text>
+<line x1="64" x2="864" y1="150.0" y2="150.0" stroke="#44475a" stroke-dasharray="2 5"/>
+<text class="lbl" x="54" y="154.0" text-anchor="end">160</text>
+<rect class="fade" x="65.0" y="342.3" width="12.3" height="2.7" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Aug 2023: 1 contributions</title></rect>
+<text class="lbl" x="64.0" y="363">Aug '23</text>
+<text class="lbl" x="158.5" y="363">Jan '24</text>
+<text class="lbl" x="217.7" y="363">Apr</text>
+<text class="lbl" x="277.0" y="363">Jul</text>
+<text class="lbl" x="337.0" y="363">Oct</text>
+<rect class="fade" x="377.7" y="334.4" width="17.5" height="10.6" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Dec 2024: 4 contributions</title></rect>
+<rect class="fade" x="397.9" y="326.4" width="17.5" height="18.6" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Jan 2025: 7 contributions</title></rect>
+<text class="lbl" x="396.9" y="363">Jan '25</text>
+<rect class="fade" x="418.1" y="281.2" width="15.6" height="63.8" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Feb 2025: 24 contributions</title></rect>
+<rect class="fade" x="436.3" y="257.2" width="17.5" height="87.8" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Mar 2025: 33 contributions</title></rect>
+<rect class="fade" x="456.5" y="337.0" width="16.9" height="8.0" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Apr 2025: 3 contributions</title></rect>
+<text class="lbl" x="455.5" y="363">Apr</text>
+<rect class="fade" x="496.3" y="339.7" width="16.9" height="5.3" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Jun 2025: 2 contributions</title></rect>
+<rect class="fade" x="515.8" y="331.7" width="17.5" height="13.3" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Jul 2025: 5 contributions</title></rect>
+<text class="lbl" x="514.8" y="363">Jul</text>
+<text class="lbl" x="574.7" y="363">Oct</text>
+<rect class="fade" x="615.5" y="337.0" width="17.5" height="8.0" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Dec 2025: 3 contributions</title></rect>
+<rect class="fade" x="635.7" y="331.7" width="17.5" height="13.3" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Jan 2026: 5 contributions</title></rect>
+<text class="lbl" x="634.7" y="363">Jan '26</text>
+<rect class="fade" x="674.1" y="339.7" width="17.5" height="5.3" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Mar 2026: 2 contributions</title></rect>
+<rect class="fade" x="694.3" y="315.8" width="16.9" height="29.2" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Apr 2026: 11 contributions</title></rect>
+<text class="lbl" x="693.3" y="363">Apr</text>
+<rect class="fade" x="713.9" y="321.1" width="17.5" height="23.9" rx="2" fill="#8be9fd" fill-opacity=".22"><title>May 2026: 9 contributions</title></rect>
+<text class="lbl" x="752.6" y="363">Jul</text>
+<rect class="fade" x="813.5" y="299.8" width="17.5" height="45.2" rx="2" fill="#8be9fd" fill-opacity=".22"><title>Oct 2026: 17 contributions</title></rect>
+<text class="lbl" x="812.5" y="363">Oct</text>
+<path class="fade" d="M64.0,343.8 L68.6,343.8 L73.1,343.8 L77.7,343.8 L82.2,343.8 L86.8,343.8 L91.4,343.8 L95.9,343.8 L100.5,343.8 L105.0,343.8 L109.6,343.8 L114.2,343.8 L118.7,343.8 L123.3,343.8 L127.8,343.8 L132.4,343.8 L137.0,343.8 L141.5,343.8 L146.1,343.8 L150.6,343.8 L155.2,343.8 L159.8,343.8 L164.3,343.8 L168.9,343.8 L173.4,343.8 L178.0,343.8 L182.6,343.8 L187.1,343.8 L191.7,343.8 L196.2,343.8 L200.8,343.8 L205.4,343.8 L209.9,343.8 L214.5,343.8 L219.0,343.8 L223.6,343.8 L228.2,343.8 L232.7,343.8 L237.3,343.8 L241.9,343.8 L246.4,343.8 L251.0,343.8 L255.5,343.8 L260.1,343.8 L264.7,343.8 L269.2,343.8 L273.8,343.8 L278.3,343.8 L282.9,343.8 L287.5,343.8 L292.0,343.8 L296.6,343.8 L301.1,343.8 L305.7,343.8 L310.3,343.8 L314.8,343.8 L319.4,343.8 L323.9,343.8 L328.5,343.8 L333.1,343.8 L337.6,343.8 L342.2,343.8 L346.7,343.8 L351.3,343.8 L355.9,343.8 L360.4,343.8 L365.0,343.8 L369.5,343.8 L374.1,343.8 L378.7,343.8 L383.2,343.8 L385.2,338.9 L387.8,338.9 L392.3,338.9 L396.9,338.9 L398.9,337.7 L401.5,337.7 L406.0,337.7 L410.6,337.7 L413.8,330.4 L415.1,330.4 L419.7,330.4 L424.3,330.4 L428.2,301.1 L428.8,301.1 L433.4,301.1 L437.9,301.1 L438.6,298.7 L439.9,295.0 L442.5,293.8 L443.2,290.2 L443.8,287.7 L447.1,287.7 L447.7,286.5 L448.4,281.6 L451.6,281.6 L452.3,275.5 L452.9,268.2 L453.6,264.6 L454.9,260.9 L456.2,260.9 L460.7,260.9 L462.0,257.2 L465.3,257.2 L469.9,257.2 L474.4,257.2 L479.0,257.2 L483.5,257.2 L488.1,257.2 L492.7,257.2 L497.2,257.2 L501.8,256.0 L502.4,254.8 L506.3,254.8 L510.9,254.8 L515.5,252.4 L518.7,248.7 L520.0,248.7 L524.6,248.7 L529.1,248.7 L533.7,248.7 L538.3,248.7 L542.8,248.7 L547.4,248.7 L551.9,248.7 L556.5,248.7 L561.1,248.7 L565.6,248.7 L570.2,248.7 L574.7,248.7 L579.3,248.7 L583.9,248.7 L588.4,248.7 L593.0,248.7 L597.6,248.7 L602.1,248.7 L606.7,248.7 L611.2,248.7 L615.8,248.7 L620.4,248.7 L624.9,248.7 L629.5,248.7 L634.0,245.1 L634.7,243.8 L635.3,242.6 L638.6,242.6 L643.2,242.6 L647.7,241.4 L649.7,240.2 L650.3,239.0 L652.3,239.0 L656.8,239.0 L661.4,239.0 L666.0,239.0 L670.5,239.0 L673.1,236.5 L675.1,236.5 L679.6,236.5 L684.2,236.5 L688.8,236.5 L693.3,236.5 L697.9,236.5 L698.5,235.3 L702.4,235.3 L705.0,234.1 L706.3,232.9 L707.0,223.1 L711.6,223.1 L713.5,221.9 L714.2,217.0 L714.8,212.2 L716.1,212.2 L720.7,212.2 L725.2,212.2 L729.8,212.2 L734.4,212.2 L738.9,212.2 L743.5,212.2 L748.0,212.2 L752.6,212.2 L757.2,212.2 L761.7,212.2 L766.3,212.2 L770.8,212.2 L775.4,212.2 L780.0,212.2 L784.5,212.2 L789.1,212.2 L793.6,212.2 L798.2,212.2 L802.8,212.2 L807.3,212.2 L811.9,212.2 L816.4,210.9 L817.1,209.7 L818.4,192.7 L819.0,191.4 L821.0,191.4 L825.6,191.4 L830.1,191.4 L834.7,191.4 L839.2,191.4 L843.8,191.4 L848.4,191.4 L852.9,191.4 L857.5,191.4 L862.0,191.4 L864.0,191.4 L864.0,345 L64.0,345 Z" fill="url(#fill)"/>
+<path class="draw" d="M64.0,343.8 L68.6,343.8 L73.1,343.8 L77.7,343.8 L82.2,343.8 L86.8,343.8 L91.4,343.8 L95.9,343.8 L100.5,343.8 L105.0,343.8 L109.6,343.8 L114.2,343.8 L118.7,343.8 L123.3,343.8 L127.8,343.8 L132.4,343.8 L137.0,343.8 L141.5,343.8 L146.1,343.8 L150.6,343.8 L155.2,343.8 L159.8,343.8 L164.3,343.8 L168.9,343.8 L173.4,343.8 L178.0,343.8 L182.6,343.8 L187.1,343.8 L191.7,343.8 L196.2,343.8 L200.8,343.8 L205.4,343.8 L209.9,343.8 L214.5,343.8 L219.0,343.8 L223.6,343.8 L228.2,343.8 L232.7,343.8 L237.3,343.8 L241.9,343.8 L246.4,343.8 L251.0,343.8 L255.5,343.8 L260.1,343.8 L264.7,343.8 L269.2,343.8 L273.8,343.8 L278.3,343.8 L282.9,343.8 L287.5,343.8 L292.0,343.8 L296.6,343.8 L301.1,343.8 L305.7,343.8 L310.3,343.8 L314.8,343.8 L319.4,343.8 L323.9,343.8 L328.5,343.8 L333.1,343.8 L337.6,343.8 L342.2,343.8 L346.7,343.8 L351.3,343.8 L355.9,343.8 L360.4,343.8 L365.0,343.8 L369.5,343.8 L374.1,343.8 L378.7,343.8 L383.2,343.8 L385.2,338.9 L387.8,338.9 L392.3,338.9 L396.9,338.9 L398.9,337.7 L401.5,337.7 L406.0,337.7 L410.6,337.7 L413.8,330.4 L415.1,330.4 L419.7,330.4 L424.3,330.4 L428.2,301.1 L428.8,301.1 L433.4,301.1 L437.9,301.1 L438.6,298.7 L439.9,295.0 L442.5,293.8 L443.2,290.2 L443.8,287.7 L447.1,287.7 L447.7,286.5 L448.4,281.6 L451.6,281.6 L452.3,275.5 L452.9,268.2 L453.6,264.6 L454.9,260.9 L456.2,260.9 L460.7,260.9 L462.0,257.2 L465.3,257.2 L469.9,257.2 L474.4,257.2 L479.0,257.2 L483.5,257.2 L488.1,257.2 L492.7,257.2 L497.2,257.2 L501.8,256.0 L502.4,254.8 L506.3,254.8 L510.9,254.8 L515.5,252.4 L518.7,248.7 L520.0,248.7 L524.6,248.7 L529.1,248.7 L533.7,248.7 L538.3,248.7 L542.8,248.7 L547.4,248.7 L551.9,248.7 L556.5,248.7 L561.1,248.7 L565.6,248.7 L570.2,248.7 L574.7,248.7 L579.3,248.7 L583.9,248.7 L588.4,248.7 L593.0,248.7 L597.6,248.7 L602.1,248.7 L606.7,248.7 L611.2,248.7 L615.8,248.7 L620.4,248.7 L624.9,248.7 L629.5,248.7 L634.0,245.1 L634.7,243.8 L635.3,242.6 L638.6,242.6 L643.2,242.6 L647.7,241.4 L649.7,240.2 L650.3,239.0 L652.3,239.0 L656.8,239.0 L661.4,239.0 L666.0,239.0 L670.5,239.0 L673.1,236.5 L675.1,236.5 L679.6,236.5 L684.2,236.5 L688.8,236.5 L693.3,236.5 L697.9,236.5 L698.5,235.3 L702.4,235.3 L705.0,234.1 L706.3,232.9 L707.0,223.1 L711.6,223.1 L713.5,221.9 L714.2,217.0 L714.8,212.2 L716.1,212.2 L720.7,212.2 L725.2,212.2 L729.8,212.2 L734.4,212.2 L738.9,212.2 L743.5,212.2 L748.0,212.2 L752.6,212.2 L757.2,212.2 L761.7,212.2 L766.3,212.2 L770.8,212.2 L775.4,212.2 L780.0,212.2 L784.5,212.2 L789.1,212.2 L793.6,212.2 L798.2,212.2 L802.8,212.2 L807.3,212.2 L811.9,212.2 L816.4,210.9 L817.1,209.7 L818.4,192.7 L819.0,191.4 L821.0,191.4 L825.6,191.4 L830.1,191.4 L834.7,191.4 L839.2,191.4 L843.8,191.4 L848.4,191.4 L852.9,191.4 L857.5,191.4 L862.0,191.4 L864.0,191.4" fill="none" stroke="url(#stroke)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+<g class="fade"><circle class="pulse" cx="864.0" cy="191.4" r="6" fill="#ff79c6"/><circle cx="864.0" cy="191.4" r="5" fill="#ff79c6" stroke="#282a36" stroke-width="2"/><text x="852.0" y="177.4" fill="#f8f8f2" font-size="13" font-weight="700" text-anchor="end">126 total</text></g>
+<text x="864" y="381" fill="#6272a4" font-size="10" text-anchor="end"><tspan fill="#ff79c6">━</tspan> cumulative contributions   <tspan fill="#8be9fd">■</tspan> per month</text>
+</svg>
